@@ -18,7 +18,7 @@ This project demonstrates how to build a grounded, hallucination-aware RAG syste
 
 The system only answers when evidence is retrieved. Otherwise, it returns "I don't know."
 
-## 🧠 Architecture
+## Architecture
 Pipeline flow:
 
 ```code
